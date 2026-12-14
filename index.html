@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NET-WEB | Currency & Exchange Rates</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="app-title">NET‑WEB</h1>
+            <button id="darkModeToggle" class="toggle-btn">🌙</button>
+        </header>
+
+        <p class="subtitle">Currency Exchange Rate Web Application</p>
+
+        <main class="main-content">
+            <section class="card">
+                <h2>Currency Converter</h2>
+                <div class="form-group">
+                    <label>Amount</label>
+                    <input type="number" id="amount" value="1">
+                </div>
+                <div class="form-group">
+                    <label>From</label>
+                    <select id="fromCurrency">
+                        <option value="USD">US Dollar (USD)</option>
+                        <option value="JPY">Japanese Yen (JPY)</option>
+                        <option value="EUR">Euro (EUR)</option>
+                        <option value="PHP">Philippine Peso (PHP)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>To</label>
+                    <select id="toCurrency">
+                        <option value="PHP">Philippine Peso (PHP)</option>
+                        <option value="USD">US Dollar (USD)</option>
+                        <option value="JPY">Japanese Yen (JPY)</option>
+                        <option value="EUR">Euro (EUR)</option>
+                    </select>
+                </div>
+                <button id="convertBtn" class="main-btn">Convert</button>
+                <div id="resultBox" class="result-box"></div>
+            </section>
+
+            <section class="card">
+                <h2>📊 USD → PHP Exchange Rate (7 Days)</h2>
+                <canvas id="chartUSD"></canvas>
+            </section>
+
+            <section class="card">
+                <h2>📊 JPY → PHP Exchange Rate (7 Days)</h2>
+                <canvas id="chartJPY"></canvas>
+            </section>
+
+            <section class="card">
+                <h2>📊 EUR → PHP Exchange Rate (7 Days)</h2>
+                <canvas id="chartEUR"></canvas>
+            </section>
+
+            <section class="card full-width">
+                <h2>🌐 Additional Currency Overview</h2>
+                <div id="currencyOverview"></div>
+                <canvas id="chartOverview"></canvas>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>NET‑WEB © 2026 | Built with Frankfurter & fawazahmed0/currency‑api</p>
+        </footer>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
